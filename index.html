@@ -20,7 +20,6 @@ header h1{margin:0;font-size:2.2rem}
 .tab-btn{background-color:rgba(255,255,255,.2);color:white;border:2px solid rgba(255,255,255,.1);border-bottom:none;padding:12px 30px;font-size:1.1rem;font-weight:bold;cursor:pointer;border-radius:16px 16px 0 0;transition:all .3s ease;flex:1 1 auto;max-width:230px;min-height:48px;font-family:inherit}
 .tab-btn:hover{background-color:rgba(255,255,255,.35)}
 .tab-btn.active{background-color:#eef1f8;color:#16233d;border-color:#eef1f8;box-shadow:0 -4px 10px rgba(0,0,0,.05)}
-.tab-btn.active.tokyo-active{background-color:#eef1f8;border-color:#eef1f8}
 @media (prefers-color-scheme:dark){.tab-btn.active{background-color:#0a1122;border-color:#0a1122;color:#eef2ff}}
 @media (max-width:560px){.tab-btn{padding:12px 8px;font-size:1rem}header h1{font-size:1.55rem}#header-text{padding:2rem 1rem .8rem}}
 .tab-content{display:none;animation:fadeIn .4s ease}
@@ -333,7 +332,7 @@ ul.timeline li::before{content:"•";color:var(--secondary-color);font-size:1.5r
 <div class="main-tabs">
 <button id="btn-melbourne" class="tab-btn" onclick="switchTab('melbourne-tab','🇦🇺 墨爾本自由行行程表','8/29 - 9/5 ｜ 當日天氣・日出日落・Google Maps 快速按鈕 ⛅',this)">🇦🇺 墨爾本</button>
 <button id="btn-shanghai" class="tab-btn" onclick="switchTab('shanghai-tab','🇨🇳 上海三天兩夜自由行','10/8 - 10/10 ｜ 大師賽 × 朱家角 × 當日天氣・高德／Google Maps ⛅',this)">🇨🇳 上海</button>
-<button id="btn-tokyo" class="tab-btn active tokyo-active" onclick="switchTab('tokyo-tab','🇯🇵 東京・關東自由行行程表','12/19 - 12/26 ｜ 聖誕生日之旅・當日天氣與雨備 🎄',this)">🇯🇵 東京</button>
+<button id="btn-tokyo" class="tab-btn active" onclick="switchTab('tokyo-tab','🇯🇵 東京・關東自由行行程表','12/19 - 12/26 ｜ 聖誕生日之旅・當日天氣與雨備 🎄',this)">🇯🇵 東京</button>
 </div>
 </header>
 <!-- ================= 墨爾本分頁（東京同款風格＋Google Maps＋當日天氣） ================= -->
